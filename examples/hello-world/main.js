@@ -1,4 +1,4 @@
-const { menubar } = require('../../lib');
+const { menubar } = require('../..');
 
 const mb = menubar();
 
