@@ -73,6 +73,8 @@ The return value of `menubar()` is a `Menubar` class instance, which has these p
 - `showWindow()`: show the menubar window,
 - `hideWindow()`: hide the menubar window
 
+See the reference [API docs](./docs/classes/_menubar_.menubar.md).
+
 ## `menubar()` Options
 
 You can pass an optional options object into the `menubar` function:
@@ -94,6 +96,8 @@ You can pass an optional options object into the `menubar` function:
 - `showDockIcon` (default false) - Configure the visibility of the application dock icon.
 - `showOnRightClick` (default false) - Show the window on 'right-click' event instead of regular 'click'
 
+See the reference [API docs](./docs/interfaces/_types_.options.md).
+
 ## Events
 
 The `Menubar` class is an event emitter:
@@ -107,6 +111,10 @@ The `Menubar` class is an event emitter:
 - `after-hide` - the line after `window.hide()` is called
 - `after-close` - after the `.window` (BrowserWindow) property has been deleted
 - `focus-lost` - emitted if always-on-top option is set and the user clicks away
+
+## API Docs
+
+See the reference [API docs](./docs/globals.md).
 
 ## Tips
 
